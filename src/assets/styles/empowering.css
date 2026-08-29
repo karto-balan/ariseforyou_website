@@ -1,0 +1,43 @@
+/* ========== EMPOWERING ========== */
+
+.empowering,
+.footer-section {
+  background-image: url('../images/ARISE\ WEBSITE_microsite-11.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  /* width: 100%; */
+  /* height: 900px; */
+  z-index: 1;
+}
+
+@media (max-width: 575.98px) {
+
+  /* Further reduce heading font size for the smallest screens */
+  .empowering .fs-1 {
+    font-size: 1.8rem !important;
+  }
+
+  /* Further reduce paragraph font size for readability */
+  .empowering .fs-5 {
+    font-size: 1rem !important;
+  }
+
+  /* Slightly increase line-height on heading for better readability when it wraps */
+  .empowering .heading-tight {
+    line-height: 1.2;
+  }
+
+  /* Reduce vertical padding on the container to save space */
+  .empowering .container {
+    padding-top: 2.5rem !important;
+    padding-bottom: 2.5rem !important;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .emp-line {
+    font-size: 0.95rem !important;
+   
+  }
+}

@@ -1,0 +1,195 @@
+/* Base Styles (your existing code) */
+.fu-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.fu-modal {
+  background: #fff;
+  width: 450px;
+  border-radius: 10px;
+  padding: 20px;
+  position: relative;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.fu-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.fu-close-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.fu-subtitle {
+  font-size: 14px;
+  color: #777;
+  margin: 10px 0;
+}
+
+.fu-upload-box {
+  border: 2px dashed #ccc;
+  border-radius: 6px;
+  text-align: center;
+  padding: 20px;
+  margin: 15px 0;
+}
+
+.fu-upload-label {
+  display: block;
+  color: #000;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.fu-browse-btn {
+  background: #FF4808;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.fu-file-preview {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fafafa;
+  border: 1px solid #eee;
+  border-radius: 6px;
+  padding: 8px 10px;
+  margin-bottom: 15px;
+}
+
+.fu-file-info {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+}
+
+.fu-progress {
+  font-size: 12px;
+  color: #FF4808;
+}
+
+.fu-remove-btn {
+  border: none;
+  background: none;
+  font-size: 16px;
+  cursor: pointer;
+  color: #FF4808;
+}
+
+.fu-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.fu-cancel-btn {
+  background: #ccc;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.fu-save-btn {
+  background: #FF4808;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.fu-save-btn:disabled {
+  background: #FF4808;
+  cursor: not-allowed;
+}
+
+/* ========================= */
+/* 📱 Mobile Responsiveness */
+/* ========================= */
+@media (max-width: 768px) {
+  .fu-modal {
+    width: 90%;
+    max-width: 400px;
+    padding: 15px;
+  }
+
+  .fu-subtitle {
+    font-size: 13px;
+  }
+
+  .fu-upload-box {
+    padding: 15px;
+  }
+
+  .fu-browse-btn {
+    padding: 6px 12px;
+    font-size: 14px;
+  }
+
+  .fu-file-info {
+    font-size: 13px;
+  }
+
+  .fu-progress {
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 480px) {
+  .fu-modal {
+    width: 95%;
+    max-width: 350px;
+    padding: 12px;
+  }
+
+  .fu-close-btn {
+    font-size: 18px;
+  }
+
+  .fu-subtitle {
+    font-size: 12px;
+  }
+
+  .fu-upload-box {
+    padding: 12px;
+  }
+
+  .fu-file-preview {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .fu-actions {
+    flex-direction: column;
+    gap: 8px;
+    align-items: stretch;
+  }
+
+  .fu-cancel-btn,
+  .fu-save-btn {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+  }
+}

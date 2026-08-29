@@ -1,0 +1,252 @@
+/* ========== HEADERS ========== */
+
+.logo-box, .logo-box img {
+  width: 100px;
+  height: 120px;
+}
+
+/* Base styles for the header container. It's a flex column on mobile by default. */
+.header-container {
+  background-color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+}
+
+/* The image wrapper will take full width, and the image inside will be responsive */
+.header-image-wrapper {
+  width: 100%;
+  line-height: 0; /* Removes extra space below the image */
+}
+.header-background-image {
+  width: 100%;
+  height: auto;
+}
+
+/* The content wrapper holds the text and button */
+.content-wrapper {
+  width: 100%;
+  z-index: 2; /* Ensures content is on top when we use absolute positioning on desktop */
+}
+
+.header-contents {
+  display: flex;
+  flex-direction: column;
+}
+
+.header-contents .title-box .txt-size {
+  font-size: 28px;
+  line-height: 1.3;
+}
+
+.header-contents .title-box .txt-red {
+  font-size: 30px;
+}
+
+.header-contents .img-box img {
+  height: 4px;
+  margin-top: 10px;
+}
+
+.header-contents .txt-box {
+  width: 100%;
+  max-width: 90%;
+  margin-top: 20px;
+}
+
+.header-contents .txt-box .txt-size {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.header-contents .btn-box {
+  padding: 30px 0 50px 0;
+  width: 100%;
+  max-width: 90%;
+  margin-top: 20px;
+}
+
+.header-contents .btn-box .btn-design {
+  font-size: 16px;
+  padding: 12px 24px;
+  border-radius: 30px;
+}
+
+.header-contents .btn-box img {
+  height: 14px;
+  margin-left: 10px;
+}
+
+/* ================== MEDIA QUERY FOR DESKTOP ================== */
+@media (min-width: 992px) {
+  .logo-box, .logo-box img {
+    width: 150px;
+    height: 170px;
+  }
+
+  /* On desktop, make the container relative to position the content absolutely inside it. */
+  .header-container {
+    position: relative;
+    /* We don't need flexbox here anymore, as the children will be positioned */
+  }
+
+  /* Position the image wrapper to be the background layer */
+  .header-image-wrapper {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1; /* Behind the content */
+  }
+
+  .header-background-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Behaves like background-size: cover */
+  }
+
+  /* Position the content wrapper on top of the image */
+  .content-wrapper {
+    position: relative; /* Stays in flow but provides stacking context */
+    width: 100%;
+    height: 100%;
+    background-color: transparent; /* Ensure it doesn't have a white background */
+  }
+  
+  .header-contents .title-box .txt-size{
+    font-size: 74px;
+  }
+
+  .header-contents .img-box img{
+    height: 7px;
+  }
+
+  .header-contents .txt-box, .header-contents .btn-box{
+    width: 700px;  
+  }
+
+  .header-contents .txt-box .txt-size{
+    font-size: 20px;
+  }
+
+  .header-contents .btn-box .txt-size{
+    font-size: 24px;
+  }
+
+  .header-contents .btn-box {
+    padding: 80px 0 150px 0 ;
+  }
+
+  .header-contents .btn-box img{
+    height: 20px;
+  }
+}
+/* ========== MOBILE/TABLET FADE-UP BACKGROUND IMAGE ========== */
+@media (max-width: 768px) {
+  .header-container {
+    position: relative;
+    background-color: #fff;
+    overflow: hidden;
+  }
+
+  /* Image behind content */
+  .header-image-wrapper {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 0;
+  }
+
+  .header-background-image {
+    width: 100%;
+    height: auto;
+    display: block;
+    opacity: 1;
+    -webkit-mask-image: linear-gradient(to top, rgba(0,0,0,1), rgba(0,0,0,0.5));
+    -webkit-mask-repeat: no-repeat;
+    -webkit-mask-size: 100% 100%;
+    mask-image: linear-gradient(to top, rgba(0,0,0,1), rgba(0,0,0,0.5));
+    mask-repeat: no-repeat;
+    mask-size: 100% 100%;
+  }
+
+  /* Content above image */
+  .content-wrapper {
+    position: relative;
+    z-index: 1;
+  }
+}
+
+/* ========== SPECIFIC ADJUSTMENTS PER BREAKPOINT ========== */
+
+/* For 768px */
+@media (max-width: 768px) {
+  .header-contents .title-box .txt-size {
+    font-size: 30px;
+    line-height: 1.3;
+  }
+  .header-contents .title-box .txt-red {
+    font-size: 32px;
+  }
+  .header-contents .txt-box .txt-size {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  .header-contents .btn-box {
+    padding: 28px 0 50px 0;
+  }
+}
+
+/* For 425px */
+@media (max-width: 425px) {
+  .header-contents .title-box .txt-size {
+    font-size: 24px;
+    line-height: 1.25;
+  }
+  .header-contents .title-box .txt-red {
+    font-size: 26px;
+  }
+  .header-contents .txt-box .txt-size {
+    font-size: 13px;
+    line-height: 1.45;
+  }
+  .header-contents .btn-box {
+    padding: 5px 0 75px 0;
+  }
+  .new-padding {
+    padding-top: 10px;
+  }
+}
+
+/* For 375px */
+@media (max-width: 375px) {
+  .header-contents .title-box .txt-size {
+    font-size: 22px;
+  }
+  .header-contents .title-box .txt-red {
+    font-size: 24px;
+  }
+  .header-contents .txt-box .txt-size {
+    font-size: 12.5px;
+  }
+  .header-contents .btn-box {
+    padding: 5px 0 70px 0;
+  }
+}
+
+/* For 320px */
+@media (max-width: 320px) {
+  .header-contents .title-box .txt-size {
+    font-size: 20px;
+  }
+  .header-contents .title-box .txt-red {
+    font-size: 22px;
+  }
+  .header-contents .txt-box .txt-size {
+    font-size: 12px;
+  }
+  .header-contents .btn-box {
+    padding: 2px 0 80px 0;
+  }
+}

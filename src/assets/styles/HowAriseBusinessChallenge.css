@@ -1,0 +1,140 @@
+.howarise_container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #2F66AC;
+  padding-left: 40px;
+}
+
+.howarise_content {
+  flex: 1;
+  padding-right: 30px;
+}
+
+.howarise_title {
+  margin-bottom: 20px;
+   color: #fff;
+}
+
+.howarise_subtitle {
+  margin-bottom: 20px;
+  font-size: 18px;
+  color: #fff;
+  line-height: 1.5;
+}
+
+.howarise_step {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+
+.howarise_image img {
+  width: 100%;
+  max-width:700px;
+  height: auto;
+}
+
+.howarise_bar {
+  display: inline-block;
+  width: 4px;
+  height: 20px;
+  background: #ff3c3c;
+  margin-right: 10px;
+  margin-top: 4px;
+}
+
+.howarise_step p {
+  font-size: 20px;
+  margin: 0;
+  color: #fff;
+  line-height: 1.5;
+}
+
+.howarise_closing {
+  font-weight: bold;
+  margin-top: 20px;
+  color: #fff;
+  font-size: 18px;
+}
+
+.howarise_image {
+  flex-shrink: 0;
+  transform: translateY(5%);
+}
+
+.howarise_image-circle {
+  border-radius: 50%;
+  overflow: hidden;
+  border: 5px solid white;
+  background: #2F66AC;
+  padding: 5px;
+}
+
+.howarise_image-circle img {
+  display: block;
+  width: 200px;
+  height: auto;
+  border-radius: 50%;
+}
+
+/* ===================== MOBILE RESPONSIVENESS ===================== */
+@media (max-width: 768px) {
+  .howarise_container {
+    flex-direction: column; /* Stack content */
+    padding: 20px;
+    text-align: center;
+  }
+
+  .howarise_image {
+    display: none; /* Hide image on mobile */
+  }
+
+  .howarise_content {
+    padding: 0;
+    text-align: left;
+  }
+
+  .howarise_subtitle {
+    font-size: 16px;
+  }
+
+  .howarise_step p {
+    font-size: 16px;
+  }
+
+  .howarise_closing {
+    font-size: 16px;
+  }
+}
+
+/* Extra fine-tuning for small phones */
+@media (max-width: 425px) {
+  .howarise_container {
+    padding: 15px;
+  }
+}
+
+@media (max-width: 375px) {
+  .howarise_title {
+    font-size: 20px;
+  }
+
+  .howarise_subtitle,
+  .howarise_step p,
+  .howarise_closing {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 325px) {
+  .howarise_title {
+    font-size: 20px;
+  }
+
+  .howarise_subtitle,
+  .howarise_step p,
+  .howarise_closing {
+    font-size: 18px;
+  }
+}

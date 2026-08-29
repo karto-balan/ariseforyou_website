@@ -1,0 +1,182 @@
+/* =============== BASE STYLES (Desktop & Tablet) =============== */
+.why-attend-container {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  margin: 4rem;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 8px;
+}
+
+.left-panel {
+  flex: 1.1;
+  position: relative;
+  padding-top: 2rem;
+  padding-left: 2rem;
+}
+
+.content-image {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.why-attend-box {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background-color: #2F66AC;
+  color: white;
+  padding: 1.25rem 2rem;
+  z-index: 1;
+}
+
+.why-attend-box h2 {
+  margin: 0;
+  font-size: 2rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.right-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.attention-heading {
+  color: #FF4808;
+  font-size: 2.2rem;
+  font-weight: 700;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.right-panel p {
+  margin: 0;
+  line-height: 1.6;
+  font-size: 1.2rem;
+}
+
+
+/* =============== GENERIC RESPONSIVE (Below 900px) =============== */
+@media (max-width: 900px) {
+  .why-attend-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 2rem;
+    margin: 2rem;
+    padding: 1.5rem;
+  }
+
+  .left-panel {
+    width: 100%;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .why-attend-box {
+    position: static;
+    margin-bottom: 1rem;
+    width: 100%;
+    text-align: left;
+  }
+
+  .why-attend-box h2 {
+    font-size: 1.8rem;
+  }
+
+  .attention-heading {
+    font-size: 1.8rem;
+  }
+
+  .right-panel p {
+    font-size: 1rem;
+  }
+}
+
+
+/* =============== MOBILE SPECIFIC (325px, 375px, 425px) =============== */
+
+/* --- 425px --- */
+@media (max-width: 426px) {
+  .why-attend-container {
+    margin: 1.5rem;
+    padding: 1rem;
+    gap: 1.5rem;
+  }
+
+  .why-attend-box h2 {
+    font-size: 1.6rem;
+  }
+
+  .attention-heading {
+    font-size: 20px;
+  }
+
+  .right-panel p {
+    font-size: 16px;
+    line-height: 1.5;
+    text-align: left;
+  }
+}
+
+/* --- 375px --- */
+@media (max-width: 375px) {
+  .why-attend-container {
+    margin: 1rem;
+    padding: 0.8rem;
+    gap: 1.2rem;
+  }
+
+  .why-attend-box {
+    padding: 0.8rem 1rem;
+  }
+
+  .why-attend-box h2 {
+    font-size: 1.4rem;
+  }
+
+  .attention-heading {
+    font-size: 1.4rem;
+    line-height: 1.3;
+
+  }
+
+  .right-panel p {
+    font-size: 16px;
+    text-align: left;
+  }
+}
+
+/* --- 325px --- */
+@media (max-width: 325px) {
+  .why-attend-container {
+    margin: 0.8rem;
+    padding: 0.6rem;
+    gap: 1rem;
+  }
+
+  .why-attend-box {
+    padding: 0.6rem 0.8rem;
+  }
+
+  .why-attend-box h2 {
+    font-size: 1.2rem;
+  }
+
+  .attention-heading {
+    font-size: 1.2rem;
+  }
+
+  .right-panel p {
+    font-size: 16px;
+    line-height: 1.4;
+    text-align: left;
+  }
+}

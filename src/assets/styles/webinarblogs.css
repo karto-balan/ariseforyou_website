@@ -1,0 +1,189 @@
+
+.esb-page-container {
+    background-color: #ffffff;
+    color: #212529; 
+    line-height: 1.6;
+    padding: 4rem;
+}
+
+.top-blue-bar {
+    height: 10px;
+    background-color: #005a9c;
+}
+
+.esb-content-wrapper {
+    /* max-width: 1200px; */
+    margin: 0 auto;
+    padding: 0rem 2rem;
+}
+
+/* --- Header Section --- */
+.esb-header {
+    display: flex;
+    gap: 11rem;
+    align-items: center;
+    margin-bottom: 5rem;
+    /* background: #F5F5F5; */
+    /* padding: 4rem; */
+}
+
+.header-title-column {
+    flex: 1;
+}
+
+.header-title-column h1 {
+    font-size: 3.2rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin: 0;
+}
+
+.orange-dotted-divider {
+    width: 200px;
+    height: 3px;
+    background-image: linear-gradient(to right, #FF4808 50%, transparent 50%);
+    background-size: 15px 3px;
+    background-repeat: repeat-x;
+    margin: 1.5rem 0;
+    border: none;
+}
+
+.header-text-column {
+    flex: 1.2;
+    font-size: 1.2rem;
+}
+
+/* --- Main Content Section --- */
+.esb-main-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    /* padding: 4rem; */
+}
+
+.right-column {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+    font-size: 1.2rem;
+}
+.left-column{
+    display: flex;
+    flex-direction: column;
+    gap: 3.5rem;
+    font-size: 1.2rem;
+}
+
+.date-text {
+    font-weight: 500;
+    font-size: 1.2rem;
+}
+
+.text-block {
+    font-size: 1rem;
+}
+
+.text-block strong {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.text-block p {
+    margin: 0;
+    font-size: 1.2rem;
+}
+
+/* Key Areas Grid (in right column) */
+.key-areas-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+}
+
+.key-area-box {
+    background-color: #f8f9fa;
+    padding: 1.5rem 1rem;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 0.95rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 110px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+}
+
+/* Image (in right column) */
+.main-image {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+/* --- Footer Section --- */
+.esb-footer {
+    text-align: center;
+    margin: 0rem auto;
+    padding: 0 2rem;
+}
+
+.footer-red-text {
+    color: #FF4808;
+    font-size: 2.5rem;
+    font-weight: 700 !important;
+    margin: 0;
+}
+
+.footer-black-text {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin: 0.5rem 0 0 0;
+    color: #000;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 992px) {
+    .esb-header {
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+        gap:1rem;
+    }
+    .esb-main-content {
+        grid-template-columns: 1fr;
+    }
+    .header-text-column {
+        flex: 1; /* Reset flex-grow */
+    }
+}
+
+@media (max-width: 768px) {
+    .esb-content-wrapper {
+        padding: 2rem 1.5rem;
+    }
+    .esb-header h1 {
+        font-size: 2.5rem;
+        gap:1rem;
+    }
+    .esb-footer {
+        margin-top: 2rem;
+    }
+    .footer-black-text {
+        font-size: 2rem;
+    }
+    .key-areas-grid {
+        /* Keep 2x2 on tablets, switch to 1x4 on smaller phones */
+    }
+}
+
+@media (max-width: 480px) {
+    .key-areas-grid {
+        grid-template-columns: 1fr; /* Stack boxes on small screens */
+    }
+    .esb-page-container{
+        padding: 1rem;
+    }
+}

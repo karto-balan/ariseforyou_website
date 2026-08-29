@@ -1,0 +1,163 @@
+/* src/components/Header/Header.css */
+
+/* --- Header Section --- */
+.site-header {
+  background-image: url('../images/FAQ.png');
+  background-color: #040c18; /* Dark blue background fallback */
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+  padding-bottom: 5rem;
+}
+
+.header-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* --- Top Bar: Logo, Nav, Button --- */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+/* --- Logo Styling --- */
+.logo {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.logo-top {
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+  position: relative;
+}
+
+.logo-i {
+  position: relative;
+}
+
+/* The red dot above the 'i' */
+.logo-i::before {
+  content: "";
+  position: absolute;
+  top: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 7px;
+  height: 7px;
+  background-color: #FF4808;
+  border-radius: 50%;
+}
+
+.tm {
+  font-size: 0.8rem;
+  font-weight: 400;
+  vertical-align: super;
+  margin-left: 2px;
+}
+
+.logo-bottom {
+  font-size: 1.8rem;
+  font-weight: 700;
+  line-height: 0.8;
+}
+
+.red-4 {
+  color:#FF4808;
+}
+
+/* --- Main Navigation --- */
+.main-nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+
+.main-nav a {
+  color: #ffffff;
+  font-weight: 500;
+  font-size: 1rem;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.main-nav a:hover {
+  color: #FF4808;
+}
+
+.main-nav a.active {
+  color: #FF4808;
+  font-weight: 700;
+}
+
+/* --- CTA Button --- */
+.cta-button {
+  background-color:#FF4808;
+  color: #ffffff;
+  padding: 12px 35px;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 1rem;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.cta-button:hover {
+  background-color: #FF4808;
+}
+
+/* --- Hero Section Content --- */
+.hero-section {
+  padding: 80px 0;
+  max-width: 50%;
+}
+
+.hero-section h1 {
+  font-size: 4rem;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.2;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 1200px) {
+  .main-nav {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .header-container {
+    padding: 0 20px;
+  }
+  .cta-button {
+    display: none;
+  }
+  .hero-section {
+    max-width: 100%;
+    text-align: center;
+    padding: 40px 0;
+  }
+  .hero-section h1 {
+    font-size: 2.5rem;
+  }
+  .top-bar {
+    justify-content: center;
+  }
+  .logo {
+    transform: scale(0.9);
+  }
+}

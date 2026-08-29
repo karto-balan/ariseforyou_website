@@ -1,0 +1,91 @@
+/* ===== LANDING PATH SECTION ===== */
+.landing-path-section {
+    background-color: #F7F7F7;
+    padding: 50px 15px;
+}
+
+.landing-path-title-box {
+    margin-bottom: 30px;
+}
+
+.landing-path-title {
+    font-size: 35px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.landing-path-border-image-box img {
+    width: 100%;
+    max-width: 800px;
+    height: 6px;
+    display: block;
+    margin: 0 auto;
+}
+
+.landing-path-carousel {
+    gap: 20px;
+}
+
+.landing-path-card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 300px; /* fixed small size */
+    margin: 10px;
+}
+
+.landing-path-logo {
+    width: 55px;
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.landing-path-card h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.landing-path-card p {
+    font-size: 14px;
+    color: #666;
+    margin: 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .landing-path-carousel {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .landing-path-card {
+        width: 60%;
+    }
+}
+
+@media (max-width: 425px) {
+    .landing-path-card {
+        width: 80%;
+    }
+
+    .landing-path-title {
+        font-size: 24px;
+    }
+
+    .landing-path-logo {
+        width: 60px;
+        height: 60px;
+    }
+
+    .landing-path-card h3 {
+        font-size: 16px;
+    }
+
+    .landing-path-card p {
+        font-size: 12px;
+    }
+}

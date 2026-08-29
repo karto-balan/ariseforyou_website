@@ -1,0 +1,172 @@
+/* PaymentSuccess.css */
+
+/* General adjustments for smaller screens */
+@media (max-width: 767px) {
+  .container {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  /* Logo size adjustment */
+  .payment-success-logo {
+    width: 120px !important; /* Smaller logo on mobile */
+  }
+
+  /* Header font size */
+  .payment-success-header {
+    font-size: 1.8rem !important; /* Adjust H2 size */
+  }
+
+  /* Alert font size */
+  .payment-success-alert h3 {
+    font-size: 1rem !important; /* Adjust H3 inside alert */
+  }
+
+  /* Confirmation card padding and margins */
+  .cards {
+    padding: 15px !important;
+    margin-left: 10px !important;
+    margin-right: 10px !important;
+  }
+
+  /* "You are all Set" header inside card */
+  .confirmation-header {
+    font-size: 1.2rem !important;
+  }
+
+  /* Text within the gray box */
+  .confirmation-message p {
+    font-size: 0.9rem !important;
+    margin: 5px 0 !important;
+  }
+
+  /* Transaction details card */
+  .transaction-details-card {
+    padding: 12px !important;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .transaction-details-card h5 {
+    font-size: 1.1rem !important;
+  }
+
+  .transaction-details-card p {
+    font-size: 0.9rem !important;
+  }
+
+  /* Back to Home button */
+  .back-home-button {
+    font-size: 1.1rem !important;
+    padding: 8px 20px !important;
+    margin-bottom: 30px !important; /* Reduce bottom margin */
+  }
+}
+
+/* Specific adjustments for 425px width and below */
+@media (max-width: 425px) {
+  .payment-success-header {
+    font-size: 1.6rem !important;
+  }
+
+  .payment-success-alert h3 {
+    font-size: 0.9rem !important;
+  }
+
+  .confirmation-header {
+    font-size: 1.1rem !important;
+  }
+
+  .confirmation-message p {
+    font-size: 0.85rem !important;
+  }
+
+  .transaction-details-card h5 {
+    font-size: 1rem !important;
+  }
+
+  .transaction-details-card p {
+    font-size: 0.85rem !important;
+  }
+
+  .back-home-button {
+    font-size: 1rem !important;
+    padding: 7px 18px !important;
+  }
+}
+
+/* Specific adjustments for 375px width and below */
+@media (max-width: 375px) {
+  .payment-success-logo {
+    width: 100px !important;
+  }
+
+  .payment-success-header {
+    font-size: 1.4rem !important;
+  }
+
+  .payment-success-alert h3 {
+    font-size: 0.85rem !important;
+  }
+
+  .confirmation-header {
+    font-size: 1rem !important;
+  }
+
+  .confirmation-message p {
+    font-size: 0.8rem !important;
+  }
+
+  .transaction-details-card h5 {
+    font-size: 0.95rem !important;
+  }
+
+  .transaction-details-card p {
+    font-size: 0.8rem !important;
+  }
+
+  .back-home-button {
+    font-size: 0.9rem !important;
+    padding: 6px 15px !important;
+  }
+}
+
+/* Specific adjustments for 320px width and below */
+@media (max-width: 320px) {
+  .payment-success-logo {
+    width: 90px !important;
+  }
+
+  .payment-success-header {
+    font-size: 1.3rem !important;
+  }
+
+  .payment-success-alert h3 {
+    font-size: 0.8rem !important;
+  }
+
+  .cards {
+    padding: 10px !important;
+  }
+
+  .confirmation-header {
+    font-size: 0.95rem !important;
+  }
+
+  .confirmation-message p {
+    font-size: 0.75rem !important;
+  }
+
+  .transaction-details-card h5 {
+    font-size: 0.9rem !important;
+  }
+
+  .transaction-details-card p {
+    font-size: 0.75rem !important;
+  }
+
+  .back-home-button {
+    font-size: 0.85rem !important;
+    padding: 5px 12px !important;
+  }
+}

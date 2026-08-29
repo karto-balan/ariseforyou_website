@@ -1,0 +1,72 @@
+.arisewhy_section {
+  background-color: #fff;
+  background-image: url('../images/svg/BG Pattern.svg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.arisewhy_content {
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.arisewhy_image {
+  flex: 1;
+  text-align: center;
+}
+
+.arisewhy_image img {
+  width: 100%;
+  height: auto;
+}
+
+.arisewhy_text {
+  flex: 1;
+  min-width: 280px;
+}
+
+.arisewhy_title {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.arisewhy_underline {
+  width: 100px;
+  height: 3px;
+  background: linear-gradient(to right, #FF4808, #fff);
+  margin: 10px 0 20px 0;
+}
+
+.arisewhy_text p {
+  font-size: 20px;
+  line-height: 1.6;
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+/* ===================== MOBILE RESPONSIVENESS ===================== */
+@media (max-width: 768px) {
+  .arisewhy_content {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .arisewhy_text {
+    text-align: center;
+    font-size: 16px;
+  }
+
+  .arisewhy_title {
+    font-size: 24px;
+  }
+
+  .arisewhy_text p {
+    font-size: 16px;
+  }
+}

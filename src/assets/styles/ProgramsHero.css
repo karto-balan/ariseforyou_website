@@ -1,0 +1,152 @@
+.idea-impact-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 12%;
+  min-height: 100vh;
+  position: relative;
+  color: #000;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.left-content {
+  flex: 1;
+  max-width: 40%;
+}
+
+.left-content h2 {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.left-content .highlight {
+  color: #FF4808;
+}
+
+.right-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: flex-start;
+}
+
+.card {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 16px;
+  border: 1.5px solid #FF4808;
+  padding: 20px;
+  border-radius: 12px;
+  font-size: 1.4rem;
+  font-weight: 600;
+  min-width: 220px;
+  background: none;
+}
+
+.card .icon {
+  width: 32px;
+  height: 32px;
+}
+
+@media (max-width: 768px) {
+  .idea-impact-section {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px 20px;
+    background-size: cover;
+    gap: 40px; 
+  }
+
+  .left-content {
+    max-width: 100%;
+    margin-bottom: 0;
+  }
+
+  .left-content h2 {
+    font-size: 1.4rem;
+  }
+
+  .right-cards {
+    flex-direction: row;    
+    justify-content: center;  
+    align-items: center;
+    width: 100%;         
+    gap: 10px;             
+  }
+
+  .card {
+    width: auto;              /* <<< CHANGED: Let content decide the width */
+    justify-content: center;
+    font-size: 1.2rem;
+    padding: 12px 20px;       /* Adjusted padding */
+    background: #ffffff;      /* <<< CHANGED: Solid white background */
+  }
+
+  .card .icon {
+    width: 28px;
+    height: 28px;
+  }
+}
+
+@media (max-width: 426px) {
+  .left-content h2 {
+    font-size: 1.6rem;
+    margin-top: -70px;
+  }
+
+  .card {
+    font-size: 1rem;
+    padding: 10px 10px;
+    width: auto;
+    min-width: 110px;
+  }
+
+  .card .icon {
+    width: 24px;
+    height: 24px;
+  }
+  
+  /* You can remove the .right-cards rule from here as it's inherited */
+  
+  .idea-impact-section {
+    min-height: 85vh;
+    margin-top: 70px;
+  }
+}
+
+/* 375px and below (Smaller mobile devices) */
+@media (max-width: 375px) {
+  .card {
+    font-size: 0.95rem;
+    padding: 10px 14px;
+    min-width: 44px;
+    gap:10px;
+  }
+
+  .card .icon {
+    width: 22px;
+    height: 22px;
+  }
+}
+@media (max-width: 325px) {
+  .card {
+    font-size: 0.9rem;
+    padding: 10px 5px;
+    width: auto;
+    min-width: 90px;
+    gap:10px;
+  }
+
+  .card .icon {
+    width: 20px;
+    height: 20px;
+  }
+  
+}

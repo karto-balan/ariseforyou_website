@@ -1,0 +1,17 @@
+.steps-section {
+  width: 100%;
+  height: 61vh; /* adjust as needed */
+  background-image: url("../../assets/images/fileWeb.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  margin-top: 25px;
+}
+
+/* Mobile View */
+@media (max-width: 768px) {
+  .steps-section {
+    height: 950px;
+    background-image: url("../../assets/images/filemobile.webp");
+  }
+}

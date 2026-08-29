@@ -1,0 +1,206 @@
+/* ===== Hero Wrapper ===== */
+.hero-wrapper {
+  width: 100%;
+  height: 90vh;
+  background-position: right;
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+  position: relative;
+}
+
+/* ===== Text Overlay ===== */
+.text-block {
+  position: absolute;
+  top: 14%;
+  left: 14%;
+  max-width: 450px;
+  color: white;
+}
+
+.text-block h2 {
+  font-size: 2.7rem;
+  margin: 0.3em 0;
+  line-height: 1.3;
+}
+
+.text-block h1 {
+  font-size: 2.7rem;
+
+  margin-top: 0.6em;
+}
+
+.new-enroll-btn {
+  background-color: #1e73be;
+  border: none;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 10px;
+
+  font-size: 1.3rem;
+  cursor: pointer;
+  margin-top: 20px;
+  transition: 0.3s;
+}
+
+.new-enroll-btn:hover {
+  background-color: #155a8a;
+}
+
+/* ===== Foreground Image ===== */
+.hero-person {
+  position: absolute;
+  right: -4%;
+  bottom: 78px;
+  width: 54%;
+  max-width: 1000px;
+  height: auto;
+  z-index: 2;
+}
+
+/* ===== Partners Section ===== */
+.partners-bar {
+  background-color: #000;
+  width: 100%;
+  padding: 25px 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.partners-row {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  width: 100%;
+  max-width: 1200px;
+  gap: 40px;
+}
+
+.partners-row h3 {
+  font-size: 1.5rem;
+
+  margin: 0;
+  color: white;
+  white-space: nowrap;
+}
+
+.highlight {
+  color: #ff4b00;
+  margin-right: 5px;
+  font-size: 2rem;
+}
+
+.logos {
+  display: flex;
+  align-items: center;
+  gap: 90px;
+  flex-wrap: nowrap;
+}
+
+.logos img,
+.placeholder {
+  width: 90px;
+  height: 60px;
+  /* background: white; */
+  color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+/* ===== Footer Bar ===== */
+.footer-bar {
+  background-color: #1e73be;
+  text-align: center;
+  padding: 15px;
+}
+
+.footer-bar p {
+  margin: 0;
+  font-size: 2rem;
+  color: white;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+  .hero-wrapper {
+    height: auto;
+    background-position: top;
+    background-size: cover;
+    text-align: center;
+  }
+
+  .text-block {
+    position: relative;
+    top: auto;
+    left: auto;
+    text-align: center;
+    margin: 60px auto 20px;
+    color: white;
+  }
+
+  .text-block h2 {
+    font-size: 1.4rem;
+    line-height: 1.4;
+  }
+
+  .text-block h1 {
+    font-size: 1.6rem;
+    margin-top: 0.2em;
+    margin-bottom: 2em;
+  }
+
+  .new-enroll-btn {
+    font-size: 0.9rem;
+    padding: 10px 25px;
+  }
+
+  .hero-person {
+    position: relative;
+    display: block;
+    width: 100%;
+    margin: 0 auto;
+    bottom: auto;
+    right: -30%;
+    margin-top: -40px;
+  }
+
+  .partners-bar {
+    padding: 20px;
+  }
+
+  .partners-row {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .logos {
+    flex-wrap: nowrap;
+    justify-content: center;
+    gap: 25px;
+  }
+
+  .partners-row h3 {
+    font-size: 1.2rem;
+    text-align: center;
+  }
+
+  .logos img,
+  .placeholder {
+    width: 70px;
+    height: 50px;
+  }
+
+  .footer-bar p {
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+}

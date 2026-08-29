@@ -1,0 +1,68 @@
+.landing-cta-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  min-height: 200px;
+}
+
+.landing-cta-container {
+  background-color: #ffffff;
+  padding: 40px 20px;
+  border-radius: 8px;
+  text-align: center;
+
+  max-width: 800px;
+  width: 100%;
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Center everything inside */
+  gap: 20px; /* Space between heading and button */
+}
+
+.landing-cta-heading {
+  font-size: 2em;
+  color: #333333;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.landing-cta-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f44336;
+  color: #ffffff;
+  padding: 15px 30px;
+  border-radius: 40px; /* Rounded button */
+  font-size: 1.2em;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.landing-cta-button:hover {
+  background-color: #e53935;
+}
+
+.landing-cta-button-arrow {
+  margin-left: 10px;
+  font-size: 1.2em;
+  line-height: 1;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .landing-cta-heading { font-size: 2em; }
+  .landing-cta-button { padding: 12px 25px; font-size: 1.1em; }
+}
+
+@media (max-width: 480px) {
+  .landing-cta-heading { font-size: 1.5em; }
+  .landing-cta-button { padding: 10px 20px; font-size: 1em; }
+  .landing-cta-button-arrow { margin-left: 8px; font-size: 1em; }
+}

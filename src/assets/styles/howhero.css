@@ -1,0 +1,225 @@
+.arise-banner {
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    color: #000;
+}
+
+.arise-banner-overlay {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.arise-banner-content {
+    max-width: 1200px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.arise-text-section {
+    flex: 1;
+}
+
+.title {
+    font-size: 5rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    font-size: 4rem;
+    font-weight: 700;
+    color: red;
+    margin-bottom: 10px;
+}
+
+.description {
+    font-size: 3.5rem;
+    font-weight: 500;
+}
+
+.arise-image-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.arise-image-section img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+}
+
+.arise-welcome-section {
+    background-color: #f5f5f5;
+    padding: 40px 20px;
+    text-align: center;
+    font-weight: 600;
+}
+
+.welcome-text {
+    font-size: 23px;
+    font-weight: 600;
+    color: #000;
+    max-width: 1000px;
+    margin: 0 auto 20px;
+    line-height: 1.6;
+}
+
+.highlight-text {
+    font-size: 22px;
+    font-weight: 600;
+    color: #FF4808;
+}
+
+@media screen and (max-width: 768px) {
+    .arise-banner-content {
+        /* flex-direction: column; */
+        text-align: left;
+        padding: 0 10px;
+    }
+
+    .arise-image-section {
+        margin-top: 20px;
+    }
+}
+
+/* For tablets and smaller laptops */
+@media screen and (max-width: 600px) {
+    .title {
+        font-size: 30px;
+    }
+
+    .subtitle {
+        font-size: 22px;
+    }
+
+    .description {
+        font-size: 18px;
+    }
+
+    .arise-image-section img {
+        max-width: 320px;
+    }
+
+    .arise-banner {
+        background-size: cover;
+        background-position: center;
+        min-height: 30vh;
+        width: 100%;
+    }
+}
+
+/* Mobile large (425px) */
+@media screen and (max-width: 425px) {
+    .title {
+        font-size: 28px;
+    }
+
+    .subtitle {
+        font-size: 20px;
+    }
+
+    .description {
+        font-size: 16px;
+    }
+
+    .arise-banner-overlay {
+        padding: 20px 10px;
+    }
+
+    .arise-banner {
+        background-size: cover;
+        background-position: center;
+        min-height: 30vh;
+        width: 100%;
+    }
+
+    .welcome-text,
+    .highlight-text {
+        font-size: 16px;
+        padding: 0 10px;
+    }
+}
+
+/* Mobile medium (375px) */
+@media screen and (max-width: 375px) {
+    .title {
+        font-size: 26px;
+    }
+
+    .subtitle {
+        font-size: 18px;
+    }
+
+    .description {
+        font-size: 15px;
+    }
+
+    .arise-image-section img {
+        max-width: 280px;
+    }
+
+    .arise-banner {
+        background-size: cover;
+        background-position: center;
+        min-height: 30vh;
+        width: 100%;
+    }
+
+    .welcome-text,
+    .highlight-text {
+        font-size: 16px;
+        padding: 0 10px;
+    }
+}
+
+/* Mobile small (325px) */
+@media screen and (max-width: 325px) {
+    .title {
+        font-size: 22px;
+    }
+
+    .subtitle {
+        font-size: 16px;
+    }
+
+    .description {
+        font-size: 14px;
+    }
+
+    .arise-image-section img {
+        max-width: 250px;
+    }
+
+    .arise-banner-overlay {
+        padding: 15px 8px;
+    }
+
+    .arise-banner {
+        background-size: cover;
+        background-position: center;
+        min-height: 30vh;
+        width: 100%;
+    }
+
+    .welcome-text,
+    .highlight-text {
+        font-size: 16px;
+        padding: 0 10px;
+    }
+}

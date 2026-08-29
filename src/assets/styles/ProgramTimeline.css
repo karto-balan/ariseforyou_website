@@ -1,0 +1,171 @@
+.timeline-container {
+  background-color: #ffffff;
+  padding: 30px 40px;
+  border-radius: 12px;
+  max-width: 1200px;
+  margin: 40px auto;
+  background-image: url('../images/svg/BG Pattern.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.rg-paragraph-list {
+      font-size: 1.4rem;
+    line-height: 1.7;
+    text-align: center;
+}
+.timeline-title {
+  text-align: center;
+  font-size: 2.2rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.timeline-title::after {
+  content: '';
+  display: block;
+  width: 120px;
+  height: 4px;
+  background: linear-gradient(to right, #f56e28, #f8a53e);
+  border-radius: 2px;
+  margin: 10px auto 30px;
+}
+
+.timeline-table {
+  display: flex;
+  flex-direction: column;
+}
+
+.timeline-header,
+.timeline-row {
+  display: flex;
+  align-items: center;
+  padding: 16px 0;
+  border-bottom: 1px solid #FF4808;
+}
+
+/* Remove border from the last row */
+.timeline-row:last-child {
+  border-bottom: none;
+}
+
+.timeline-header {
+  color: #2F66AC;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.header-status,
+.cell-status {
+  flex: 3;
+  display: flex;
+  align-items: center;
+}
+
+.header-date,
+.cell-date {
+  flex: 2;
+  font-size: 20px ;
+}
+
+.header-status {
+  padding-left: 10%;
+  font-size: 20px;
+}
+
+.row-number {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #2F66AC;
+  min-width: 50px;
+  margin-right: 20px;
+}
+
+.status-text {
+  font-size: 1.2rem;
+  font-weight: bold !important;
+}
+
+/* Styling for the date cells */
+.cell-date {
+  font-size: 1.2rem;
+}
+
+.vertical-separator {
+  height: 30px;
+  width: 1px;
+  background-color: #000;
+  margin: 0 24px;
+}
+
+.cell-date {
+  font-size: 1.2rem;
+  border-left: 1px solid #000;
+  padding-left: 24px;
+}
+@media (max-width: 768px) {
+  .timeline-container {
+    padding: 16px 10px;
+    margin: 16px 5px;
+  }
+
+  .timeline-title {
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+  }
+
+  .timeline-title::after {
+    width: 60px;
+    height: 3px;
+    margin: 6px auto 16px;
+  }
+
+  /* Keep rows horizontal like a table */
+  .timeline-header,
+  .timeline-row {
+    flex-direction: row;  /* 👈 keep side by side */
+    align-items: center;
+    padding: 10px 0;
+    gap: 8px;
+  }
+
+  .header-status,
+  .cell-status {
+    flex: 2;
+    font-size: 0.9rem;
+  }
+
+  .header-date,
+  .cell-date {
+    flex: 1.5;
+    font-size: 0.9rem;
+    padding-left: 8px;
+  }
+
+  .row-number {
+    font-size: 1rem;
+    margin-right: 10px;
+    min-width: 30px;
+  }
+
+  .status-text {
+    font-size: 12px;
+  }
+
+  .cell-date {
+    font-size: 12px;
+    border-left: 1px solid #ccc;
+    padding-left: 10px;
+  }
+
+  .vertical-separator {
+    height: 20px;
+    margin: 0 12px;
+  }
+
+  .rg-paragraph-list {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+}

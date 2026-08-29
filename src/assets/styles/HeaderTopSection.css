@@ -1,0 +1,385 @@
+:root {
+  --navbar-height: 100px;
+  --transition-speed: 0.3s;
+}
+
+/* Navbar spacer - pushes content down */
+.navbar-spacer {
+  height: var(--navbar-height);
+}
+
+.sticky-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #FEFDFBff;
+  z-index: 1000;
+  height: var(--navbar-height);
+  transition: all var(--transition-speed) ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.sticky-navbar.scrolled {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.navbar-container {
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 0 20px;
+  height: 100%;
+}
+
+/* Desktop-only join button container - now handled by `enroll-btn-li` inside the nav */
+/* .join-button-container is removed in favor of direct li styling */
+
+.join-btn {
+  background-color: #FF4808;
+  color: white;
+  font-weight: 900;
+  font-size: 1rem;
+  padding: 10px 24px;
+  border-radius: 40px;
+  text-decoration: none;
+  white-space: nowrap; /* Prevent text wrapping */
+}
+
+.join-btn:hover {
+  background-color: #FF4808;
+}
+
+.navbar-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+  gap: 20px;
+}
+
+.logo-box {
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.arise4u-black-logo {
+  height: 60px;
+  width: auto;
+}
+
+.nav {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+}
+
+.nav-link {
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 15px;
+  color: #000;
+  transition: color var(--transition-speed) ease;
+  font-size: 1rem;
+  white-space: nowrap;
+}
+
+.nav-link.active {
+  color: #FF4808;
+}
+
+.navbar-toggler {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  z-index: 1001;
+  display: none; /* Hide by default */
+}
+
+.navbar-toggler-icon {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 24px;
+  height: 18px;
+  position: relative;
+}
+
+.navbar-toggler-icon .bar {
+  height: 2px;
+  width: 100%;
+  background-color: #000;
+  transition: all var(--transition-speed) ease;
+}
+
+.navbar-toggler-icon.open .bar:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.navbar-toggler-icon.open .bar:nth-child(2) {
+  opacity: 0;
+}
+
+.navbar-toggler-icon.open .bar:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* Dropdown specific styles (if used) */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 1001;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  list-style: none;
+  margin: 0;
+  padding: 10px 0;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  min-width: 160px;
+  display: none;
+}
+
+.dropdown-menu.open {
+  display: block;
+}
+
+.dropdown-item {
+  display: block;
+  padding: 8px 15px;
+  text-decoration: none;
+  color: #000;
+  font-size: 1rem;
+}
+
+.dropdown-item:hover {
+  background-color: #f5f5f5;
+  color: #FF4808;
+}
+
+.nav-link:hover {
+  color: #FF4808;
+}
+
+.nav-link.dropdown-toggle:focus,
+.nav-link.dropdown-toggle:active {
+  color: #FF4808;
+  background-color: transparent;
+  outline: none;
+  box-shadow: none;
+}
+
+/* Mobile-specific components and actions */
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Mobile-join-btn: hidden by default, shown by media query when applicable */
+.mobile-join-btn {
+  display: none; /* Hidden by default */
+  background-color: #FF4808;
+  color: white;
+  font-weight: 700;
+  font-size: 0.9rem;
+  padding: 8px 18px;
+  border-radius: 40px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+/* New: Styling for the Enroll button inside the nav ul */
+.enroll-btn-li {
+  /* Default for desktop: visible and aligned with nav items */
+  margin-left: 20px; /* Spacing from last nav item */
+}
+
+
+/* Mobile styles (<768px) */
+@media (max-width: 767px) {
+  .dropdown-menu {
+    position: static;
+    box-shadow: none;
+    border: none;
+  }
+
+  .dropdown-menu.open {
+    display: block;
+  }
+
+  .navbar-toggler {
+    display: block; /* Show hamburger */
+  }
+
+  /* Show mobile-join-btn (beside hamburger) only when React renders it (i.e., NOT on /how-to-enroll) */
+  .navbar-actions .mobile-join-btn {
+    display: inline-block;
+  }
+
+  /* Hide the .join-btn that's inside the .nav by default on mobile */
+  .enroll-btn-li {
+    display: none;
+    margin-top: 20px;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* When the nav menu is open, and .enroll-btn-li is in the DOM, make it visible */
+  .nav-box.show .enroll-btn-li {
+    display: block;
+  }
+
+  .nav-box {
+    position: fixed;
+    top: var(--navbar-height);
+    left: 0;
+    width: 100%;
+    height: calc(100vh - var(--navbar-height));
+    background-color: #FEFDFBff;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding-top: 30px;
+    transform: translateX(100%);
+    opacity: 0;
+    transition: all var(--transition-speed) ease;
+    overflow-y: auto;
+  }
+   .nav-box.show {
+    transform: translateX(0);
+    opacity: 1;
+  }
+
+  .nav {
+    flex-direction: column;
+    align-items: center;
+    /* gap: 15px; */
+  }
+
+  .nav-link {
+    font-size: 1.2rem;
+    padding: 12px 15px;
+  }
+}
+
+/* Tablet styles (768px to 1024px) */
+@media (min-width: 768px) and (max-width: 1024px) {
+  :root {
+    --navbar-height: 90px;
+  }
+
+  .navbar-container {
+    padding: 0 30px;
+  }
+
+  .arise4u-black-logo {
+    height: 70px;
+  }
+
+  .navbar-toggler {
+    display: block;
+  }
+
+  /* Show mobile-join-btn (beside hamburger) only when React renders it (i.e., NOT on /how-to-enroll) */
+  .navbar-actions .mobile-join-btn {
+    display: inline-block;
+  }
+
+  /* Hide the .join-btn that's inside the .nav by default on tablet */
+  .enroll-btn-li {
+    display: none;
+    margin-top: 30px;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* When the nav menu is open, and .enroll-btn-li is in the DOM, make it visible */
+  .nav-box.show .enroll-btn-li {
+    display: block;
+  }
+
+  .nav-box {
+    position: fixed;
+    top: var(--navbar-height);
+    left: 0;
+    width: 100%;
+    height: calc(100vh - var(--navbar-height));
+    background-color: #FEFDFBff;
+    z-index: 1000;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    padding-top: 40px;
+    transform: translateX(100%);
+    opacity: 0;
+    transition: all var(--transition-speed) ease;
+    overflow-y: auto;
+  }
+
+  .nav-box.show {
+    transform: translateX(0);
+    opacity: 1;
+  }
+
+  .nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .nav-link {
+    font-size: 1.3rem;
+    padding: 10px 18px;
+  }
+
+}
+
+/* Desktop styles (min-width: 1025px) */
+@media (min-width: 1025px) {
+  .navbar-toggler {
+    display: none;
+  }
+
+  .mobile-join-btn {
+    display: none; /* Always hide this specific button on desktop */
+  }
+
+  /* Always show the .enroll-btn-li on desktop */
+  .enroll-btn-li {
+    display: block;
+    margin-left: 20px; /* Ensure spacing from other nav items */
+    width: auto;
+    margin-right: unset; /* Reset mobile auto margins */
+  }
+
+  .nav-box {
+    display: flex;
+    transform: translateX(0);
+    opacity: 1;
+    position: static;
+    height: auto;
+    padding-top: 0;
+    flex-direction: row;
+    margin-left: auto; /* Push entire nav to the right */
+    width: auto;
+  }
+
+  .nav {
+    flex-direction: row;
+    gap: 0;
+  }
+}

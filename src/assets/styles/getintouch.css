@@ -1,0 +1,197 @@
+/* ========== GET IN TOCUH ========== */
+
+.social-meida-box{
+  width: 60px;
+  height: 60px;
+  border-radius: 50px;
+  /* Added for centering the icon */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.social-meida-box-two{
+  width: 60px;
+  height: 60px;
+  border-radius: 14px;
+  /* Added for centering the icon */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+.social-meida-box img{
+  width: 35px;
+  height: 35px;
+}
+
+.social-meida-box-two img{
+  width: 35px;
+  height: 35px;
+}
+
+/* Email link: orange, no underline */
+.email-link {
+  color: #FF4808;
+  text-decoration: none;
+}
+
+.email-link:hover {
+  color: #FF4808; /* Slightly darker on hover */
+  text-decoration: none; /* Ensure underline doesn't appear */
+}
+
+/* .getintouch-btn-box .btn-design {
+  background-image: url('../images/ARISE\ WEBSITE_microsite-25.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 15%;
+  height: 26px;
+  z-index: 1;
+  border: none !important;
+} */
+
+.input-container .input-box{
+  border: none;
+  box-shadow: 0px 0px 2px 0px gray;
+  border-radius: 5px;
+}
+
+.black-border-img-box-two {
+  height: 17px;
+}
+.black-border-img-box-two img{
+  width: 100%;
+  height: 6px;
+}
+
+.getintouch-inputs {
+  background-image: url('../images/ARISE\ WEBSITE_microsite-22.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 0 60px 0 0 !important;
+}
+
+
+.modal-content{
+  background-image: url('../images/svg/Popup\ Pattern.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.popup-qrcode-title-box-upload{
+
+}
+
+.getintouch-btn-box .btn-design {
+  padding: 3px 25px;
+  border-radius: 50px;
+}
+
+
+/* ========== MOBILE RESPONSIVENESS (NEWLY ADDED CSS) ========== */
+
+/* For tablets and below (991px and down) */
+@media (max-width: 991px) {
+  /* Stack the main two columns */
+  .getintouch-section .row .col-4,
+  .getintouch-section .row .col-8 {
+    width: 100%;
+    flex: 0 0 100%;
+    max-width: 100%;
+    padding: 0;
+  }
+
+  /* Center-align the text in the left column and add spacing */
+  .getintouch-section .col-4 {
+    text-align: center;
+    margin-bottom: 2.5rem;
+  }
+
+  /* Adjust font sizes and margins for titles */
+  .getintouch-section .col-4 .fs-1 {
+    font-size: 2rem !important;
+    line-height: 1.2;
+    margin-top: 0 !important;
+  }
+
+  .mt-minus-15 {
+    margin-top: 0 !important;
+  }
+
+  /* Adjust padding on the form container */
+  .getintouch-inputs {
+    padding: 2.5rem 2rem !important;
+  }
+}
+
+/* For mobile devices (767px and down) */
+@media (max-width: 767px) {
+  /* Stack the two-column input fields */
+  .getintouch-inputs .row .col-6 {
+    width: 100%;
+    flex: 0 0 100%;
+    max-width: 100%;
+    padding: 0 !important; /* Reset horizontal padding */
+  }
+  
+  /* Add space below the first input in each row when they are stacked */
+  .getintouch-inputs .row .col-6:first-of-type {
+    margin-bottom: 1rem;
+  }
+
+  /* Center the submit button */
+  .getintouch-btn-box {
+    justify-content: center !important;
+  }
+
+  /* Adjust form's inner title */
+  .getintouch-inputs form > p.fs-1 {
+    font-size: 1.75rem !important;
+    text-align: center;
+  }
+}
+
+/* For small mobile devices (425px and down) */
+@media (max-width: 425px) {
+  /* Further reduce title font sizes */
+  .getintouch-section .col-4 .fs-1 {
+    font-size: 1.7rem !important;
+  }
+  .getintouch-inputs form > p.fs-1 {
+    font-size: 1.5rem !important;
+  }
+  
+  /* Adjust padding for the form on small screens */
+  .getintouch-inputs {
+    padding: 2rem 1rem !important;
+  }
+
+  .getintouch-inputs form {
+    margin: 0 !important; /* Remove inner margins of the form */
+  }
+  .getintouch-section .col-4 {
+    padding: 0 1.5rem !important;
+  }
+  .getintouch-section .col-4 .fs-5 {
+    font-size: 1.2rem !important;
+  }
+}
+/* Ensure proper alignment of social icons on mobile */
+@media (max-width: 767px) {
+  .getintouch-section .d-flex.justify-content-start.align-items-center {
+    justify-content: center !important;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .social-meida-box,
+  .social-meida-box-two {
+    margin-right: 0 !important;
+  }
+  
+}

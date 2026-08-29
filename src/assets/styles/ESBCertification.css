@@ -1,0 +1,86 @@
+/* Main wrapper for the section */
+.esc-body-wrapper {
+  padding: 4rem 2rem;
+  background-color: #fff; /* White background for this section */
+  position: relative;
+}
+
+.esc-top-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 8px;
+  background-color: #2F66AC;
+}
+
+.esc-container {
+  max-width: 1000px;
+  width: 100%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.esc-title {
+  font-size: clamp(2rem, 5vw, 2.5rem);
+  font-weight: 700;
+  color: #212529;
+  margin: 0 0 0.5rem;
+}
+
+.esc-separator {
+  height: 4px;
+  width: 40%;
+  margin: 1rem auto 2.5rem;
+  background: 
+    radial-gradient(circle at center, #FF4808 1px, transparent 1.5px) 
+    repeat-x 0 0 / 8px 4px;
+  mask-image: linear-gradient(to right, transparent, black 25%, black 75%, transparent);
+}
+
+.esc-paragraph {
+  font-size: 1.5rem;
+  /* color: #495057; */
+  line-height: 1.4;
+  margin: 0 auto 1.5rem;
+}
+
+.esc-foundation-text {
+  font-size: clamp(1.5rem, 4vw, 1.8rem);
+  font-weight: 600;
+  color: #1a6ab4;
+  margin-top: 3rem;
+}
+
+.esc-foundation-text sup {
+  font-size: 0.6em;
+  top: -0.8em;
+  font-style: normal; /* TM symbol is not typically italic */
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .esc-body-wrapper {
+    padding: 3rem 1.5rem;
+  }
+
+  .esc-paragraph {
+    font-size: 1.2rem;
+    line-height: 1.7;
+  }
+}
+
+@media (max-width: 576px) {
+  .esc-body-wrapper {
+    padding: 3rem 1rem;
+  }
+
+  .esc-separator {
+    width: 70%;
+    margin-bottom: 2rem;
+  }
+
+  .esc-paragraph {
+    font-size: 1.2rem;
+  }
+}

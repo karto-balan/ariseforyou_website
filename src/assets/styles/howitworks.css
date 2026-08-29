@@ -1,0 +1,129 @@
+
+/* ========== HOW IT WORKS ========== */
+
+
+.howitworks-title-box-two .img-box img{
+  height: 6px;
+}
+
+.howitworks-container {
+  background-color: #f6faff;
+}
+
+.col-14-1 { width: 7.14%; }
+.col-14-4 { width: 28.57%; }
+
+.col-14-1 .arrow-box {
+  margin-top: 3.5rem !important;
+}
+
+.howitworks-carousel .circle-box{
+  width: 100px;
+  height: 100px;
+  background-color: #2F66AC;
+  border-radius: 100px;
+}
+
+.howitworks-carousel .arrow-box img{
+  width: 40px !important;
+  height: 40px !important;
+} 
+.howitworks-title-box-two .img-box img {
+  width: 100%;
+  height: auto;
+  max-width: 800px; 
+  display: block;
+  margin: 0 auto;
+  max-height: 8px; 
+}
+
+.howitworks-btn-box .btn-design {
+  padding: 3px 35px;
+  border-radius: 50px;
+}
+
+/* For tablets and mobile devices (768px and down) */
+@media (max-width: 768px) {
+  /* Stack the 3 steps vertically instead of horizontally */
+  .howitworks-carousel {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem; /* Add some space between stacked items */
+  }
+
+  /* Make each step and arrow container take up most of the width */
+  .col-14-4,
+  .col-14-1 {
+    width: 90%;
+  }
+
+  /* Adjust arrow for vertical flow */
+  .col-14-1 .arrow-box {
+    margin: 0 !important; /* Reset the top margin */
+    display: flex;
+    justify-content: center;
+  }
+
+  /* Rotate the arrow to point downwards */
+  .col-14-1 .arrow-box img {
+    transform: rotate(90deg);
+    width: 20px;
+    height: 15px;
+  }
+
+  /* Adjust font sizes for better readability on smaller screens */
+  .howitworks-title-box .fs-1 {
+    font-size: 2rem !important;
+    text-align: center !important;
+  }
+
+  .howitworks-title-box .fs-5,
+  .howitworks-carousel .fs-5,
+  .howitworks-btn-box .btn-design p {
+    font-size: 1rem !important;
+  }
+  
+  /* Center the subtitle */
+  .howitworks-title-box > .font-medium.text-start {
+    text-align: center !important;
+  }
+
+  /* Adjust padding and text alignment for the bonus button */
+  .howitworks-btn-box .btn-design {
+    padding: 10px 25px;
+    text-align: center;
+  }
+
+  .howitworks-btn-box .btn-design p {
+    line-height: 1.4;
+  }
+}
+
+/* For small mobile devices (425px and down) */
+@media (max-width: 425px) {
+  /* Further reduce main title font size */
+  .howitworks-title-box .fs-1 {
+    font-size: 1.8rem !important;
+  }
+
+  /* Reduce circle size */
+  .howitworks-carousel .circle-box {
+    width: 80px;
+    height: 80px;
+  }
+  
+  /* Adjust font size inside the circle */
+  .howitworks-carousel .circle-box .fs-1 {
+      font-size: 2.5rem !important;
+  }
+
+  /* Make the bonus button fit better */
+  .howitworks-btn-box {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .howitworks-btn-box .btn-design p {
+    font-size: 0.9rem !important;
+  }
+}

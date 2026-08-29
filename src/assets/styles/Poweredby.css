@@ -1,0 +1,149 @@
+/* ========== LANDING POWER SECTION ========== */
+
+.landing-power-title-box-two .landing-power-img-box img {
+  height: 6px;
+}
+
+
+
+
+
+.landing-power-container {
+  background-color: #F7F7F7;
+}
+
+.landing-power-col-14-1 {
+  width: 7.14%;
+}
+.landing-power-col-14-4 {
+  width: 28.57%;
+}
+
+.landing-power-col-14-1 .landing-power-arrow-box {
+  margin-top: 3.5rem !important;
+}
+
+.landing-power-carousel .landing-power-circle-box {
+  width: 100px;
+  height: 100px;
+  background-color: #2f66ac;
+  border-radius: 100px;
+}
+
+.landing-power-fs-1{
+    font-size: 35px;
+    font-weight: 700;
+}
+
+.landing-power-carousel .landing-power-arrow-box img {
+  width: 40px !important;
+  height: 40px !important;
+}
+.landing-power-title-box-two .landing-power-img-box img {
+  width: 100%;
+  height: auto;
+  max-width: 800px;
+  display: block;
+  margin: 0 auto;
+  max-height: 8px;
+}
+
+.landing-power-btn-box .landing-power-btn-design {
+  padding: 3px 35px;
+  border-radius: 50px;
+}
+
+.landing-power-logo {
+  max-width: 200px; /* increase logo size */
+  height: 180px;
+  background-color: white; /* Added background for visibility */
+  padding: 15px 10px; /* Added padding for spacing around logo */
+  border-radius: 8px; 
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+}
+
+/* For tablets and mobile devices (768px and down) */
+@media (max-width: 768px) {
+  /* Stack the 3 steps vertically instead of horizontally */
+  .landing-power-carousel {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem; /* Add some space between stacked items */
+  }
+
+  /* Make each step and arrow container take up most of the width */
+  .landing-power-col-14-4,
+  .landing-power-col-14-1 {
+    width: 90%;
+  }
+
+  /* Adjust arrow for vertical flow */
+  .landing-power-col-14-1 .landing-power-arrow-box {
+    margin: 0 !important; /* Reset the top margin */
+    display: flex;
+    justify-content: center;
+  }
+
+  /* Rotate the arrow to point downwards */
+  .landing-power-col-14-1 .landing-power-arrow-box img {
+    transform: rotate(90deg);
+    width: 20px;
+    height: 15px;
+  }
+
+  /* Adjust font sizes for better readability on smaller screens */
+  .landing-power-title-box .landing-power-fs-1 {
+    font-size: 3rem !important;
+    text-align: center !important;
+  }
+
+  .landing-power-title-box .landing-power-fs-5,
+  .landing-power-carousel .landing-power-fs-5,
+  .landing-power-btn-box .landing-power-btn-design p {
+    font-size: 1rem !important;
+  }
+
+  /* Center the subtitle */
+  .landing-power-title-box > .landing-power-font-medium.landing-power-text-start {
+    text-align: center !important;
+  }
+
+  /* Adjust padding and text alignment for the bonus button */
+  .landing-power-btn-box .landing-power-btn-design {
+    padding: 10px 25px;
+    text-align: center;
+  }
+
+  .landing-power-btn-box .landing-power-btn-design p {
+    line-height: 1.4;
+  }
+}
+
+/* For small mobile devices (425px and down) */
+@media (max-width: 425px) {
+  /* Further reduce main title font size */
+  .landing-power-title-box .landing-power-fs-1 {
+    font-size: 1.8rem !important;
+  }
+
+  /* Reduce circle size */
+  .landing-power-carousel .landing-power-circle-box {
+    width: 80px;
+    height: 80px;
+  }
+
+  /* Adjust font size inside the circle */
+  .landing-power-carousel .landing-power-circle-box .landing-power-fs-1 {
+    font-size: 2.5rem !important;
+  }
+
+  /* Make the bonus button fit better */
+  .landing-power-btn-box {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .landing-power-btn-box .landing-power-btn-design p {
+    font-size: 0.9rem !important;
+  }
+}

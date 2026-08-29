@@ -1,0 +1,276 @@
+/* Note: Using a common font like 'Inter' or 'Poppins' would be ideal. For simplicity, we'll use a system font. */
+
+.funding-section-container {
+    background-color: #ffffff;
+    padding: 4rem 2rem;
+    overflow: hidden;
+    background-image: url('../images/ARISE\ WEBSITE_how-15.webp');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.funding-content-wrapper {
+    max-width: 1000px;
+    margin: 30px;
+}
+
+.funding-header h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #333;
+    margin: 0;
+}
+
+.funding-dotted-separator {
+    width: 120px;
+    height: 4px;
+    background-image: radial-gradient(circle, #FF4808 1.5px, transparent 2px);
+    background-size: 10px 10px;
+    margin: 1rem 0 1.5rem 0;
+}
+
+.funding-header p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    text-align: left;
+    max-width: 70%;
+}
+
+.funding-main-layout {
+    margin-top: 2rem;
+    position: relative;
+    min-height: 380px;
+    /* Adjust as needed to contain table and image */
+}
+
+.grants-table {
+    width: 65%;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    /* Give more space to qualifier */
+    gap: 8px;
+    position: relative;
+    z-index: 2;
+    /* Ensures table is on top of the image */
+}
+
+.grants-table-header,
+.grants-table-cell {
+    padding: 0.9rem 1.2rem;
+    border-radius: 8px;
+    color: white;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.grants-table-header {
+    background-color: #2F66AC;
+    /* Darkest Blue */
+    font-weight: bold;
+}
+
+/* The rows in the image have a subtle gradient effect from top to bottom */
+.grants-table-cell.level-0 {
+    background-color: #2e75b5;
+}
+
+.grants-table-cell.level-1 {
+    background-color: #3b80be;
+}
+
+.grants-table-cell.level-2 {
+    background-color: #5b9bd5;
+}
+
+.grants-table-cell.level-3 {
+    background-color: #6ea4d8;
+}
+
+.grants-table-cell.level-4 {
+    background-color: #6ea4d8;
+}
+
+
+.qualifier-cell {
+    text-align: left;
+}
+
+.amount-cell {
+    /* text-align: center; */
+    font-weight: bold;
+}
+
+.celebration-image {
+    position: absolute;
+    top: -50px;
+    right: -20px;
+    width: 450px;
+    height: 500px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    z-index: 1;
+    /* Behind the table */
+    pointer-events: none;
+    /* Allows clicks to pass through */
+}
+
+.grants-disclaimer {
+    font-size: 1rem;
+    margin-top: 1rem;
+    padding-left: 10px;
+}
+
+.funding-cta-box {
+    margin-top: 2.5rem;
+    background-color: #2F66AC;
+    color: white;
+    border-radius: 12px;
+    padding: 1.5rem 2.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+}
+
+.cta-text {
+    margin: 0;
+    line-height: 1.5;
+    font-size: 1.2rem;
+    flex-grow: 1;
+}
+
+.cta-button {
+    background-color: #FF4808;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 1rem 2.5rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .grants-table {
+        width: 100%;
+    }
+
+    .celebration-image {
+        opacity: 0.25;
+        right: -50px;
+    }
+}
+
+@media (max-width: 768px) {
+    .funding-section-container {
+        padding: 2.5rem 1rem;
+    }
+
+    .funding-header h1 {
+        font-size: 1.75rem;
+    }
+
+    .celebration-image {
+        display: none;
+        /* Hide image completely on mobile for clarity */
+    }
+
+    .funding-cta-box {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cta-button {
+        width: 100%;
+        margin-top: 1rem;
+    }
+
+    .funding-section-container {
+        background-image: url("../images/ARISE\ WEBSITE_how-15.webp");
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        min-height: 100vh;
+    }
+}
+
+@media (max-width: 425px) {
+    .funding-content-wrapper {
+        margin: 15px;
+    }
+
+    .funding-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .funding-header p {
+        max-width: 100%;
+    }
+
+    .grants-table {
+        grid-template-columns: 1fr;
+        /* Stack columns for small screens */
+        width: 100%;
+    }
+
+    .grants-table-header,
+    .grants-table-cell {
+        font-size: 0.85rem;
+        padding: 0.7rem 1rem;
+        text-align: center;
+    }
+
+    .qualifier-cell {
+        text-align: center;
+    }
+
+    .funding-cta-box {
+        flex-direction: column;
+        padding: 1rem;
+        text-align: center;
+    }
+
+    .cta-button {
+        width: 100%;
+        padding: 0.8rem;
+        font-size: 1rem;
+    }
+}
+
+/* ===== Extra Small Phones: up to 375px ===== */
+@media (max-width: 375px) {
+    .funding-header h1 {
+        font-size: 1.4rem;
+    }
+
+    .grants-table-header,
+    .grants-table-cell {
+        padding: 0.6rem 0.8rem;
+    }
+
+    .cta-button {
+        padding: 0.7rem;
+    }
+}
+
+/* ===== Very Small Devices: up to 325px ===== */
+@media (max-width: 325px) {
+    /* .funding-header h1 {
+        font-size: 1.2rem;
+    } */
+
+
+    .grants-table-header,
+    .grants-table-cell {
+        padding: 0.5rem 0.7rem;
+    }
+
+    .cta-button {
+        padding: 0.6rem;
+    }
+}

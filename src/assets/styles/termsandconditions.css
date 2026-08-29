@@ -1,0 +1,238 @@
+/* ========== FQA ========== */
+
+.sticky-header {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  padding: 10px 20px;
+  transition: opacity 0.4s ease-in-out;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.sticky-header.visible-header {
+  opacity: 1;
+  background-color: #000000;
+}
+
+.sticky-header.hidden-header {
+  opacity: 1;
+  background-color: transparent ;
+}
+
+
+.custom-padding-three{
+  margin: 0 20px 0 20px;
+}
+.sticky-header .btn-design {
+  padding: 3px 30px;
+  border-radius: 50px;
+}
+
+.sticky-header .btn-design img{
+  height: 12px;
+}
+
+.sticky-header .btn-design .txt-size{
+  font-size: 12px;
+}
+
+.legalpage-banner .txt-box{
+  position: absolute;
+  left: 70px;
+  bottom: 70px;
+}
+
+.legalpage-container {
+  background-image: url('../images/svg/BG\ Pattern.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border: 3px solid white;
+  z-index: 1;
+}
+
+.legalpage-contents {
+  width: 100%;
+}
+
+.legal-logo-box img {
+  width: 80px;
+  height: 80px;
+  padding: 10px;
+}
+
+.hamburger {
+  font-size: 28px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.nav-box.open {
+  display: block;
+}
+
+.nav-box.close {
+  display: none;
+}
+
+.nav-box.open .nav{
+  margin-top: -15px;
+}
+
+.hamburger-box{
+  height: 100px;
+  width: 150px;
+  text-align: right;
+}
+
+
+
+.legalpage-banner {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border: 3px solid white;
+  z-index: 1;
+  height: 400px;
+  position: relative;
+  margin-top: -200px;
+}
+
+.legalpage-banner.refundpolicy{
+  background-image: url('../images/legal_sheets/mobile/refund_policy.png');
+}
+
+.legalpage-banner.termsandconditions{
+  background-image: url('../images/legal_sheets/mobile/terms_and_conditions.jpg');
+}
+
+.legalpage-banner.privacypolicy{
+  background-image: url('../images/legal_sheets/mobile/privacy_policy.jpg');
+}
+
+.legalpage-banner.faqs{
+  background-image: url('../images/legal_sheets/mobile/faq.jpg');
+}
+
+
+/* ---------- MEDIA QUERY ---------- */
+
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .sticky-header .btn-design .txt-size{
+    font-size: 20px;
+  }
+  .sticky-header .btn-design img{
+    height: 20px;
+    height: 20px;
+  }
+  .custom-padding-three {
+    margin: 0 100px 0 100px;
+  }
+  .legalpage-contents {
+    width: 80%;
+  }
+  .legal-logo-box img {
+    width: 100px;
+    height: 100px;
+    padding: 10px;
+  }
+  .legalpage-banner .txt-box{
+    position: absolute;
+    left: 100px;
+    bottom: 100px;
+  }
+  .hamburger {
+    display: none;
+  }
+
+  .nav-box.close {
+    display: block;
+  }
+
+  .nav-box.open .nav{
+    margin-top: 0px;
+  }
+
+  .hamburger-box{
+    height: 100px;
+    width: 300px;
+    display: flex;
+    text-align: none;
+    align-items: center;
+  }
+
+  .legalpage-banner.refundpolicy{
+    background-image: url('../images/legal_sheets/ARISE\ WEBSITE_legal\ sheets-10.jpg');
+  }
+
+  .legalpage-banner.termsandconditions{
+    background-image: url('../images/legal_sheets/ARISE\ WEBSITE_legal\ sheets-08.jpg');
+  }
+
+  .legalpage-banner.privacypolicy{
+    background-image: url('../images/legal_sheets/ARISE\ WEBSITE_legal\ sheets-09.jpg');
+  }
+
+  .legalpage-banner.faqs{
+    background-image: url('../images/legal_sheets/ARISE\ WEBSITE_legal\ sheets-07.jpg');
+  }
+
+}
+
+@media (min-width: 992px) {
+  .sticky-header .btn-design .txt-size{
+    font-size: 20px;
+  }
+  .sticky-header .btn-design img{
+    height: 18px;
+    height: 18px;
+  }
+  .custom-padding-three {
+    margin: 0 100px 0 100px;
+  }
+  .legalpage-contents {
+    width: 80%;
+  }
+  .legal-logo-box img {
+    width: 100px;
+    height: 100px;
+    padding: 10px;
+  }
+
+  .legalpage-banner .txt-box{
+    position: absolute;
+    left: 100px;
+    bottom: 100px;
+  }
+  .nav-box.close {
+    display: block;
+  }
+  .nav-box.open .nav{
+    margin-top: 0px;
+  }
+  .hamburger-box{
+    height: 100px;
+    width: 300px;
+    display: flex;
+    text-align: none;
+    align-items: center;
+  }
+  .legalpage-banner.refundpolicy{
+    background-image: url('../images/legal_sheets/ARISE\ WEBSITE_legal\ sheets-10.jpg');
+  }
+  .legalpage-banner.termsandconditions{
+    background-image: url('../images/legal_sheets/ARISE\ WEBSITE_legal\ sheets-08.jpg');
+  }
+
+  .legalpage-banner.privacypolicy{
+    background-image: url('../images/legal_sheets/ARISE\ WEBSITE_legal\ sheets-09.jpg');
+  }
+
+  .legalpage-banner.faqs{
+    background-image: url('../images/legal_sheets/ARISE\ WEBSITE_legal\ sheets-07.jpg');
+  }
+
+
+}

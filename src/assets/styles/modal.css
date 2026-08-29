@@ -1,0 +1,110 @@
+ 
+.logo-box {
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+ 
+.btn-close1 {
+  border-radius: 25px !important;
+  background-color: #F0412A !important;
+  color: #FFFFFF !important;
+  border: none !important;
+  height: 30px;
+  width: 30px;
+ 
+}
+ 
+.font-bold {
+  font-family: 'HCLTechRoobert-Bold';
+  font-weight: 700 !important;
+}
+ 
+.popup-qrcode-title-box {
+  font-size: 43px;
+}
+ 
+ 
+.modal {
+  --bs-modal-width: 1000px !important;
+}
+ 
+ 
+ 
+.btn-close1 {
+  border-radius: 25px !important;
+  background-color: #F0412A !important;
+  color: #FFFFFF !important;
+  border: none !important;
+  height: 30px;
+  width: 30px;
+ 
+}
+ 
+.modal-header {
+  justify-content: space-between !important;
+  align-items: start !important;
+  padding: 20px !important;
+  border: none !important;
+}
+ 
+ 
+ 
+.popup-qrcode-btn-box .btn-design {
+  background-color: #F0412A !important;
+  padding: 5px 25px;
+  border: none !important;
+  border-radius: 50px !important;
+}
+ 
+.popup-upload-btn-box .btn-design {
+  background-color: #2F66AC !important;
+  padding: 5px 20px;
+  border: none !important;
+  border-radius: 50px !important;
+ 
+}
+ 
+ 
+ 
+.popup-qr_code-img, .popup-payment-success-img{
+  width: 200px;
+  height: 200px;
+}
+ 
+.popup-qr_code-frame{
+  width: 35px;
+  height: 35px;
+}
+ 
+.popup-upload-document-img{
+  width: 250px;
+  height: 250px;
+}
+ 
+.txt-blue{
+  color: #2F66AC !important;
+}
+ 
+.txt-white{
+  color: #FFFFFF !important;
+}
+ 
+ 
+.modal-content{
+  background-image: url('../images/Popup\ Pattern.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+ 
+.font-regular-four {
+  font-family: 'Antonio-Bold';
+ 
+}
+ 
+ 
+.font-regular {
+  font-family: 'HCLTechRoobert-Regular';
+  font-weight: 400 !important;
+}

@@ -1,0 +1,144 @@
+/* Main wrapper for the section */
+.wyl-body-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 2rem;
+  position: relative;
+  overflow: hidden;
+  background-image: url('../images/svg/BG Pattern.svg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+.wyl-container {
+  max-width: 1140px;
+  width: 100%;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Curved Top Image */
+.wyl-image-banner {
+  width: 100%;
+  max-width: 800px;
+  height: 200px;
+  margin: 0 auto;
+  border-bottom-left-radius: 50%;
+  border-bottom-right-radius: 50%;
+  overflow: hidden;
+  position: relative;
+  z-index: 1;
+}
+
+.wyl-image-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Main Content Area */
+.wyl-content {
+  position: relative;
+  z-index: 0;
+}
+
+.wyl-title {
+  font-size: clamp(2rem, 5vw, 2.5rem);
+  font-weight: 700;
+  color: #212529;
+  margin: 0 0 0.5rem;
+}
+
+/* Dotted separator with fade effect */
+.wyl-separator {
+  height: 4px;
+  width: 40%;
+  margin: 1rem auto 1.5rem;
+  background: 
+    radial-gradient(circle at center, #FF4808 1px, transparent 1.5px) 
+    repeat-x 0 0 / 8px 4px;
+  mask-image: linear-gradient(to right, transparent, black 25%, black 75%, transparent);
+}
+
+.wyl-subtitle {
+  font-size: 1.4rem;
+  /* color: #495057; */
+  margin: 0 auto 3rem;
+}
+
+/* Learning Areas Grid */
+.wyl-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.wyl-grid-item {
+  background-color: #f8f9fa;
+  padding: 1.5rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+  font-size: 1.2rem;
+  line-height: 1.4;
+  border: 2px solid transparent;
+  cursor: pointer;
+}
+
+/* UPDATED: Hover state for the grid items */
+.wyl-grid-item:hover {
+  border-color: #FF4808; 
+}
+
+/* The .wyl-highlighted class is no longer needed */
+
+/* Footer Text */
+.wyl-footer-text {
+  font-size: 1.4rem;
+  /* color: #495057; */
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.wyl-footer-text sup {
+  font-size: 0.6em;
+  top: -0.7em;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .wyl-grid {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .wyl-body-wrapper {
+    padding: 2rem 1rem;
+  }
+
+  .wyl-image-banner {
+    height: 150px;
+  }
+
+  .wyl-content {
+    margin-top: -60px;
+    padding-top: 80px;
+  }
+  
+  .wyl-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .wyl-grid-item {
+    min-height: auto;
+    padding: 1.2rem;
+  }
+  .wyl-footer-text {
+  font-size: 1.2rem;
+}
+}

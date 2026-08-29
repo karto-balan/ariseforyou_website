@@ -1,0 +1,30 @@
+:root {
+  --navbar-height: 100px; /* navbar height */
+}
+ 
+.navbar-spacer {
+  height: var(--navbar-height);
+}
+ 
+.simple-navbarss {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #ffffff;
+  z-index: 1000;
+  height: var(--navbar-height);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+ 
+.navbar-container-header {
+  height: 100%;
+  display: flex;
+  align-items: flex-start; /* push logo to the top-left */
+  padding-left: 10px;
+}
+ 
+.logo-box-headers img {
+  height: 120px; /* big logo size */
+}
+ 

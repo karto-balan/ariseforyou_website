@@ -1,0 +1,137 @@
+/* ========== WHO SHOULD ENROLL ========== */
+
+
+.whoshould-enroll-title-box .box-design .img-box{
+  margin-top: -10px;
+}
+.whoshould-enroll-title-box .box-design .img-box img{
+  height: 6px;
+}
+
+.whoshould-enroll-content-box .img-box img{
+  width: 320px;
+}
+
+.whoshould-card{
+  background-color: #f6faff; 
+  height: 180px;
+}
+
+.whoshould-card:hover, .whoshould-card-three:hover{
+  background-color: #2F66AC !important;
+  color: #FFFFFF;
+}
+
+.whoshould-card img, .whoshould-card-three img{
+  width: 50px;
+}
+
+.whoshould-card-three {
+  background-color: #f6faff; 
+  height: 108px;
+}
+
+
+/* For tablets and mobile phones (767px and down) */
+@media (max-width: 767.98px) {
+  /* Stack the main image column and the cards column */
+  .whoshould-enroll-content-box > .row > .col-6 {
+    width: 100%;
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  /* Center the main image and add space below it */
+  .whoshould-enroll-content-box > .row > .col-6:first-child .img-box {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+  }
+  
+  /* Make the main image responsive */
+  .whoshould-enroll-content-box > .row > .col-6:first-child .img-box img {
+    width: 100%;
+    max-width: 320px;
+    height: auto;
+  }
+
+  /* Stack the individual cards vertically */
+  .whoshould-enroll-content-box .col-6 .col-6,
+  .whoshould-enroll-content-box .col-6 .col-12 {
+    width: 100%;
+    flex: 0 0 100%;
+    max-width: 100%;
+    padding: 0;
+    margin-bottom: 1rem;
+  }
+  
+  /* Remove top margin from Bootstrap rows to rely on card margins */
+  .whoshould-enroll-content-box .col-6 .row.mt-3 {
+    margin-top: 0 !important;
+  }
+
+  /* Adjust section title for mobile */
+  .whoshould-enroll-title-box .box-design {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .whoshould-enroll-title-box .fs-1 {
+    font-size: 2rem !important;
+    text-align: center !important;
+  }
+
+  /* Adjust card styles for better vertical layout */
+  .whoshould-card,
+  .whoshould-card-three {
+    height: auto;
+    min-height: 140px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 1rem;
+    width: 100%;
+  }
+
+  /* Keep the last card's content side-by-side as there's enough space */
+  .whoshould-card-three {
+    flex-direction: row;
+    justify-content: flex-start;
+    text-align: left;
+    min-height: auto;
+    padding: 1.5rem 1rem;
+  }
+}
+
+/* For small mobile devices (425px and down) */
+@media (max-width: 425px) {
+  .whoshould-enroll-title-box .fs-1 {
+    font-size: 1.8rem !important;
+  }
+
+  .whoshould-card article.fs-5,
+  .whoshould-card-three article.fs-5 {
+    font-size: 1rem !important;
+  }
+  
+  /* Stack the content of the last card on very small screens */
+  .whoshould-card-three {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+  
+  /* Adjust margin for the newly stacked text */
+  .whoshould-card-three .ms-3 {
+    margin-left: 0 !important;
+    margin-top: 1rem;
+  }
+}
+@media (min-width: 992px) {
+    .whoshould-enroll-content-box .img-box img {
+        width: 680px;
+    }
+}

@@ -1,0 +1,194 @@
+/* assets/styles/TopHeader.css */
+
+/* The placeholder div is just an empty box. No styles needed unless for debugging. */
+.sticky-header-placeholder {
+  /* This height is set by the inline style in the React component. */
+}
+
+/* This is the initial, large state of the header */
+.privacy-header-banner {
+  width: 100%;
+  min-height: 300px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+}
+
+/* This class is ADDED by JavaScript when you scroll */
+.privacy-header-banner.sticky {
+  /* This is the key: it fixes the header to the top of the viewport */
+  position: fixed;
+  top: 0;
+  left: 0;
+  
+  /* These are your styles for the shrunken header */
+  min-height: 80px;
+  background-color: rgba(1, 12, 47, 0.95);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Hides the hero text when the header is shrunken and sticky */
+.privacy-header-banner.sticky .privacy-hero-section {
+  display: none;
+}
+
+/* The rest of your CSS is perfect and requires no changes */
+
+.privacy-header-content-wrapper {
+  padding: 25px 5%;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.privacy-header-banner.sticky .privacy-header-content-wrapper {
+  padding-top: 15px;
+  padding-bottom: 15px;
+  background: transparent;
+}
+
+.privacy-header-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+}
+
+.privacy-logo {
+  height: 50px;
+  object-fit: contain;
+}
+
+.privacy-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2.5rem;
+}
+
+.privacy-nav-link {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: color 0.3s ease;
+}
+
+.privacy-nav-link:hover {
+  color: #FF4808;
+}
+
+.privacy-nav-link.active {
+  color: #FF4808;
+}
+
+.privacy-join-button {
+  background-color: #FF4808;
+  color: white;
+  padding: 12px 35px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1rem;
+  text-transform: uppercase;
+  border: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 4px 15px rgba(255, 0, 0, 0.4);
+}
+
+.privacy-join-button:hover {
+  background-color: #FF4808;
+}
+
+.privacy-hero-section {
+  display: flex;
+  align-items: center;
+  flex-grow: 1;
+  transition: opacity 0.3s ease;
+}
+
+.privacy-hero-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: white;
+}
+
+@media (max-width: 1024px) {
+  .privacy-nav-links {
+    display: none;
+  }
+  .privacy-hero-title {
+    font-size: 2.5rem;
+  }
+  .privacy-header-content-wrapper {
+    padding: 20px 5%;
+  }
+}
+/* Hamburger Button */
+.hamburger {
+  display: none;
+  font-size: 1.8rem;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+@media (max-width: 1024px) {
+  .privacy-nav-links {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 80px;
+    right: 0;
+    width: 100%;
+    background-color: rgba(1, 12, 47, 0.98);
+    padding: 1.5rem 1.5rem 2rem; /* extra bottom padding */
+    z-index: 999;
+    transform: translateY(-100%);
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease-in-out;
+  }
+
+  .privacy-nav-links.open {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+    gap:0px;
+  }
+
+  .privacy-nav-link {
+    font-size: 1.1rem;
+    padding: 0.75rem 0;
+    text-align: center;
+    letter-spacing: 1px;
+  }
+
+  .privacy-join-button {
+    display: block;
+    margin: 1.5rem auto 0;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-size: 1.1rem;
+    text-align: center;
+    white-space: normal;
+    box-shadow: 0 4px 15px rgba(255, 72, 8, 0.6);
+    background-color: #FF4808;
+    color: white;
+    font-weight: 700;
+    text-transform: uppercase;
+    transition: background-color 0.3s ease;
+  }
+
+  .privacy-join-button:hover {
+    background-color: #e04000;
+  }
+    .hamburger {
+    display: block;
+  }
+}

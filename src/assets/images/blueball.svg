@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144.7 121.53">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #fff;
+        opacity: 0;
+      }
+
+      .cls-2 {
+        fill: #bacce3;
+        opacity: .33;
+      }
+
+      .cls-3 {
+        fill: #dde6f1;
+        opacity: .17;
+      }
+
+      .cls-4 {
+        fill: #769ac6;
+        opacity: .67;
+      }
+
+      .cls-5 {
+        fill: #3167aa;
+      }
+
+      .cls-6 {
+        fill: #5380b8;
+        opacity: .83;
+      }
+
+      .cls-7 {
+        fill: #98b3d4;
+        opacity: .5;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <g>
+      <circle class="cls-1" cx="31.75" cy="89.78" r="31.75"/>
+      <circle class="cls-3" cx="45.29" cy="80.11" r="31.75"/>
+      <circle class="cls-2" cx="58.82" cy="70.44" r="31.75"/>
+      <circle class="cls-7" cx="72.35" cy="60.77" r="31.75"/>
+      <circle class="cls-4" cx="85.88" cy="51.1" r="31.75"/>
+      <circle class="cls-6" cx="99.41" cy="41.43" r="31.75"/>
+      <circle class="cls-5" cx="112.94" cy="31.75" r="31.75"/>
+    </g>
+  </g>
+</svg>

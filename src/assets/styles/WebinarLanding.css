@@ -1,0 +1,222 @@
+.nwl-webinar-page {
+  background: #fff;
+  color: #000;
+  line-height: 1.6;
+}
+
+/* Hero Section */
+.nwl-hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  background: #1d73c9;
+  color: #fff;
+  padding: 40px 4rem;
+}
+.nwl-hero-text {
+  flex: 1 1 50%;
+  min-width: 280px;
+}
+.nwl-hero-text h1 {
+  font-size: 3rem;
+  margin: 0 0 10px;
+}
+.nwl-hero-text h1 span {
+  display: block;
+  font-size: 2.5rem;
+  max-width: 700px;
+}
+.nwl-hero-image {
+  flex: 1 1 40%;
+  min-width: 280px;
+}
+.nwl-hero-image img {
+  width: 100%;
+  height: 300px; 
+  border-radius: 8px; 
+  display: block;
+}
+
+/* Content Section */
+.nwl-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 4rem;
+  position: relative;
+  overflow: hidden;
+  background-image: url('../images/svg/BG Pattern.svg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  border-radius: 8px;
+}
+
+/* Left side: Past Webinars */
+.nwl-past-webinars {
+  flex: 1 1 30%;
+  min-width: 250px;
+}
+.nwl-past-webinars h3 {
+  color: #1d73c9;
+  margin-bottom: 15px;
+}
+.nwl-past-webinar-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+.nwl-past-webinar-item .nwl-thumb {
+  width: 40px;
+  height: 40px;
+  background: #555;
+  margin-right: 10px;
+}
+.nwl-past-webinar-item p {
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+/* Right side: Webinar details */
+.nwl-webinar-details {
+  flex: 1 1 65%;
+  min-width: 280px;
+}
+.nwl-webinar-details h4 {
+  margin-bottom: 15px;
+  line-height: 2rem;
+  font-size: 20px;
+}
+.nwl-webinar-details p {
+  margin: 10px 0;
+}
+.nwl-webinar-meta {
+  margin-top: 20px;
+  border-top: 1px solid #1d73c9;
+  padding-top: 15px;
+}
+.nwl-webinar-meta p {
+  margin: 5px 0;
+  font-size: 20px;
+}
+.nwl-webinar-meta span {
+  font-weight: bold;
+}
+.dateandtime {
+  font-weight: bold !important;
+}
+
+/* Register Button */
+.nwl-webinar-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+.nwl-register-btn {
+  background: #FF4808;
+  color: #fff;
+  font-weight: bold;
+  padding: 10px 25px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+  text-decoration: none;
+}
+.nwl-register-btn:hover {
+  background: #FF4808;
+}
+
+/* ========== RESPONSIVE STYLES ========== */
+
+/* Tablets (768px and below) */
+@media (max-width: 768px) {
+  .nwl-hero {
+    padding: 30px 2rem;
+    flex-direction: column;
+    text-align: center;
+  }
+  .nwl-hero-text {
+    margin-bottom: 20px;
+  }
+  .nwl-hero-text h1 {
+    font-size: 2.2rem;
+  }
+  .nwl-hero-text h1 span {
+    font-size: 1.8rem;
+  }
+  .nwl-hero-image img {
+    height: 250px;
+  }
+}
+
+/* Small Tablets / Large Phones (425px - 600px) */
+@media (max-width: 600px) {
+  .nwl-content {
+    flex-direction: column;
+    padding: 2rem;
+  }
+  .nwl-past-webinars {
+    margin-bottom: 30px;
+  }
+  .nwl-webinar-details h4 {
+    font-size: 16px;
+  }
+  .nwl-webinar-meta p {
+    font-size: 16px;
+  }
+  .nwl-hero-text h1 span {
+    font-size: 1.5rem;
+  }
+}
+
+/* Mobile (375px - 425px) */
+@media (max-width: 425px) {
+  .nwl-hero {
+    padding: 20px 1.5rem;
+  }
+  .nwl-hero-text h1 {
+    font-size: 1.8rem;
+  }
+  .nwl-hero-text h1 span {
+    font-size: 1.5rem;
+  }
+  .nwl-hero-image img {
+    height: 220px;
+  }
+  .nwl-content {
+    padding: 1.5rem;
+  }
+  .nwl-register-btn {
+    padding: 8px 18px;
+    font-size: 14px;
+  }
+}
+
+/* Extra Small Mobile (320px - 374px) */
+@media (max-width: 374px) {
+  .nwl-hero {
+    padding: 15px 1rem;
+  }
+  .nwl-hero-text h1 {
+    font-size: 1.6rem;
+  }
+  .nwl-hero-text h1 span {
+    font-size: 1.5rem;
+  }
+  .nwl-hero-image img {
+    height: 180px;
+  }
+  .nwl-content {
+    padding: 1rem;
+  }
+  .nwl-webinar-meta p {
+    font-size: 14px;
+  }
+  .nwl-register-btn {
+    padding: 6px 14px;
+    font-size: 13px;
+  }
+}

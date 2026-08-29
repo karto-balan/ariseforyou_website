@@ -1,0 +1,94 @@
+.step-two-wrapper {
+  background-image: url('../images/svg/BG Pattern.svg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 60px 20px;
+
+}
+
+.step-two-header {
+  background-color: #2F66AC;
+  padding: 40px 20px;
+  text-align: center;
+  color: white;
+  border-radius: 10px;
+}
+
+.step-two-header h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+  font-weight: 700;
+}
+.step-two-header p {
+  font-size: 20px;
+  margin-top: 10px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.step-two-grid {
+  margin-top: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.step-card {
+  width: 340px;
+  min-height: 400px;
+  background-color: #fff;
+  border-radius: 25px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.20);
+  padding: 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+/* Equal image height */
+.step-card img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+.step-card h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.step-card .highlight {
+  color: #FF4808;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* Stretch description to fill space */
+.step-card p {
+  font-size: 20px;
+  line-height: 1.4;
+  font-weight: 600;
+  flex-grow: 1;
+  display: flex;
+  align-items: flex-start;
+  text-align: center;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .step-card {
+    width: 100%;
+    max-width: 350px;
+    min-height: auto;
+  }
+
+  .step-two-grid {
+    gap: 20px;
+  }
+}

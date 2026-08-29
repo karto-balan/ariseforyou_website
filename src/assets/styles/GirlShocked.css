@@ -1,0 +1,140 @@
+.wait-section {
+  width: 100%;
+  background-image: url("../../assets/images/section3bg.webp");
+  background-repeat: no-repeat;
+  background-size: 100%;
+  background-position: center;
+  color: #fff;
+  padding: 80px 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  transition: background-image 0.3s ease-in-out;
+}
+
+/* Main content container */
+.wait-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 90%;
+  max-width: 1200px;
+  gap: 30px;
+}
+
+/* Left text section */
+.wait-text {
+  flex: 1;
+  text-align: left;
+}
+
+.wait-text h2 {
+
+  font-size: 2.5rem;
+  color: #ffffff;
+  margin-bottom: 10px;
+}
+
+.wait-text h4 {
+
+  font-size: 1.3rem;
+  color: #f2f2f2;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+/* Card text boxes */
+.wait-card {
+  background-color: #F0412A;
+  color: #fff;
+  font-size: 1rem;
+text-align: center;
+  line-height: 1.6;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  border: 2px solid #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Right image section */
+.wait-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  bottom: -38px;
+  left: 134px;
+}
+
+.wait-image img {
+  width: 85%;
+  max-width: 450px;
+  height: 620px;
+  object-fit: contain;
+}
+
+/* ===== Responsive (Tablet) ===== */
+@media (max-width: 992px) {
+  .wait-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .wait-text h2 {
+    font-size: 1.8rem;
+  }
+
+  .wait-text h4 {
+    font-size: 1rem;
+  }
+
+  .wait-image {
+    margin-top: 40px;
+    left: 10px;
+    bottom: -60px;
+  }
+
+  .wait-image img {
+    width: 70%;
+  }
+
+  .wait-card {
+    max-width: 90%;
+    margin: 10px auto;
+  }
+}
+
+/* ===== Responsive (Mobile) ===== */
+@media (max-width: 576px) {
+  .wait-section {
+    background-image: url("../../assets/images/section3mobile.png"); /* ← Switches to mobile bg */
+    background-size: cover;
+    background-position: top center;
+    padding: 60px 20px;
+  }
+
+  .wait-text h2 {
+    font-size: 1.6rem;
+    text-align: center;
+  }
+
+  .wait-text h4 {
+    font-size: 1rem;
+    margin-bottom: 20px;
+  }
+
+  .wait-card {
+    font-size: 0.95rem;
+    padding: 14px 16px;
+  }
+
+  .wait-image img {
+    width: 118%;
+    height: auto;
+    margin-top: 30px;
+  }
+}

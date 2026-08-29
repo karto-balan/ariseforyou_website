@@ -1,0 +1,58 @@
+@font-face {
+  font-family: 'HCLTechRoobert-Regular';
+  src: url('./HCLTechRoobert-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'HCLTechRoobert-Medium';
+  src: url('./HCLTechRoobert-Medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'HCLTechRoobert-Bold';
+  src: url('./HCLTechRoobert-Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'HCLTechRoobert-ExtraBold';
+  src: url('./HCLTechRoobert-ExtraBold.otf') format('opentype');
+  font-weight: 800;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'MyriadPro';
+  src: url('./MyriadPro-Regular.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'XHeighting';
+  src: url('./X-Heighting.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Anton';
+  src: url('./Anton.ttf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+
+@font-face {
+  font-family: 'Antonio-Bold';
+  src: url('./Antonio-Bold.ttf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+

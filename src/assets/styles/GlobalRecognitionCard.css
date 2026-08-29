@@ -1,0 +1,166 @@
+.rg-body-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  background-color: #F4F4F4;
+  background-image: url('../images/svg/BG Pattern.svg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+.rg-container {
+  max-width: 1140px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Top Section: Text and Image */
+.rg-top-section {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  margin-bottom: 3rem;
+}
+
+.rg-text-content {
+  flex: 1;
+}
+
+.rg-heading {
+  font-size: clamp(2rem, 5vw, 2.8rem);
+  font-weight: 700;
+  color: #212529;
+  margin: 0 0 0.5rem 0;
+}
+
+.rg-separator {
+  height: 4px;
+  width: 90px;
+  background: #FF4808;
+  margin-bottom: 1.5rem;
+}
+
+.rg-paragraph {
+  font-size: 1.4rem;
+  line-height: 1.7;
+  /* color: #495057; */
+}
+
+.rg-image-content {
+  flex: 1.2;
+}
+
+.rg-image-content img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  display: block;
+}
+
+/* Bottom Section: Next Steps */
+.rg-bottom-section {
+  display: flex;
+  align-items: stretch;
+  border-radius: 10px;
+}
+
+.rg-next-steps-btn {
+  background-color: #2F66AC;
+  color: #F4F4F4;
+  border: none;
+  font-size: 1.4rem;
+  font-weight: 600;
+  padding: 1.5rem 2.5rem;
+  cursor: pointer;
+  border-radius: 10px 0 0 10px;
+  transition: background-color 0.3s ease;
+  white-space: nowrap;
+}
+
+.rg-next-steps-btn:hover {
+  background-color: #2F66AC;
+}
+
+.rg-cta-box {
+  flex-grow: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: #F4F4F4;
+  padding: 1rem 1rem;
+  border-radius: 0 10px 10px 0;
+}
+
+.rg-cta-text {
+  font-size: 1.2rem;
+}
+
+.rg-vertical-divider {
+  width: 1px;
+  height: 40px;
+  background-color:#212529;
+  margin: 0 1.5rem;
+}
+
+/* Responsive Design */
+
+/* Tablet and below (e.g., screens smaller than 992px) */
+@media (max-width: 992px) {
+  .rg-top-section {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .rg-separator {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .rg-bottom-section {
+    flex-direction: column;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  }
+  
+  .rg-next-steps-btn {
+    width: 100%;
+    border-radius: 10px 10px 0 0;
+  }
+  
+  .rg-cta-box {
+    border-radius: 0 0 10px 10px;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding: 2rem;
+  }
+  
+  .rg-vertical-divider {
+    display: none;
+  }
+}
+
+/* Mobile (e.g., screens smaller than 576px) */
+@media (max-width: 576px) {
+  .rg-body-wrapper {
+    padding: 1rem;
+  }
+
+  .rg-top-section {
+    gap: 2rem;
+  }
+
+  .rg-heading {
+    font-size: 1.8rem;
+  }
+
+  .rg-paragraph,
+  .rg-cta-text {
+    font-size: 1.2rem;
+  }
+  
+  .rg-next-steps-btn {
+    font-size: 1.2rem;
+    padding: 1.2rem;
+  }
+}
